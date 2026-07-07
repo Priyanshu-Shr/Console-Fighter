@@ -117,7 +117,4 @@ Run the game:
 - Block and dodge mechanics
 - Health bars
 - Difficulty levels
-- Multiplayer mode
-- SFML graphical version
-- Sound effects and animations
 - Save and load game
